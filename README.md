@@ -1,34 +1,31 @@
-# Origins Of Frost
+# Origins of FROST 2.0.4 Beta
 
-A Nordic Skyrim modlist by **FROST FX**.
+This update brings the Open Shaders build to Origins of FROST. It ships one curated MO2 profile with Open Shaders 2.25.0, Cabbage 1.2.8 for Lux through Effects 11, and the updated gameplay, animation, and performance mods in the December playtest.
 
-## Origins Of Frost Beta â€” 2.0.0
+- The latest playtest enables Advanced Skin, Detail Maps, Procedural Aurora, Snow Deformation, Tree Wind, and Unified Water. Effects 11 provides the Cabbage post-processing.
+- The list includes updates to movement and facial animation, plus Faster Shadows, Faster Textures, and Faster Save and Startup Loading.
+- This remains a beta. Start a new game for this update and keep your earlier installation and saves if you want to continue that character.
+- The public build uses the same Open Shaders setup with DLSS 5 Neural Rendering disabled by default. The separate NVIDIA neural runtime used in the showcase is not included in the installer.
 
-Start a new game. Broad gameplay, startup performance and final LOD validation remain beta limitations.
+## Download
 
-- [Download the corrected Wabbajack installer](https://authored-files.wabbajack.org/Origins%20Of%20Frost%20v2.0%20Beta.wabbajack_7d92f762-bc2b-4c4c-9760-4bdd99c5e6e8) â€” 995 MB.
-- [Installation guide and known issues](https://github.com/FROSTGAMINGVERSE/Origins-of-FROST-Wabbajack/blob/release/2.0.0-beta/README.md)
-- [Current inventory](https://github.com/FROSTGAMINGVERSE/Origins-of-FROST-Wabbajack/blob/release/2.0.0-beta/MODLIST.csv)
-- [Validation and compliance status](https://github.com/FROSTGAMINGVERSE/Origins-of-FROST-Wabbajack/blob/release/2.0.0-beta/RELEASE-STATUS.md)
-- [Free issue support](https://github.com/FROSTGAMINGVERSE/Origins-of-FROST-Wabbajack/issues) / [Discord](https://discord.gg/bPDhhyBej3)
+[Download Origins of FROST 2.0.4 Beta](https://authored-files.wabbajack.org/Origins%20Of%20Frost%202.0.4%20Beta.wabbajack_6602e3cf-576d-484d-bc33-493cb9ed97e2)
 
-The 13 November compliance correction removes four legacy repack dependencies, sources animations from original downloads and reconstructs retained armor/combat/Markarth overrides. Regenerable cell caches and the unverified experimental Optiscaler DLSS5 bundle are excluded. GPL notices and editable native binding declarations are included. The new configuration repair file is [on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/143468?tab=files&file_id=838122); normal Wabbajack installs already include its settings.
+Installer size 3,976,574,513 bytes. SHA-256 "b730c48f4b5d3961f0de2276e818ee34ffa3e0616a3e5e5d0b7baa4c6bffc372".
 
-The compiled modlist is **CC BY-NC-SA 4.0**. The narrow MIT grant in [LICENSE](LICENSE) applies only to original FROST configuration/documentation. Third-party components retain their own terms. Download, beta access and support are free; donations never gate access.
+## Install
 
-The unofficial gallery submission [PR3950](https://github.com/wabbajack-tools/mod-lists/pull/3950) awaits maintainer approval. Bot checks validate metadata, not every asset permission or runtime behavior. Archived historical Nexus bundles remain retained by Nexus and are not dependencies of this corrected build. Permanent removal was not requested by the author.
+Use Steam Skyrim Special Edition with the owned Anniversary Upgrade creations downloaded. Install into a dedicated folder through Wabbajack and launch SKSE from the included Mod Organizer 2. The installed Stock Game runs Skyrim 1.6.1170. Give the first launch time to build the shader cache. The standard 16:9 profile is the one supplied in this release.
 
-A separate Wabbajack installation using the existing cache completed successfully; the native installed-file verifier reported **0 errors**. This does not establish new runtime/save-load or broad gameplay validation.
+If you hit an installer issue, include the version, failed step and first relevant line from the Wabbajack log. [Origins of FROST support](https://github.com/FROSTGAMINGVERSE/Origins-of-FROST-Wabbajack/issues)
 
-SHA256: `0d880aeca6035b0e04401cb61ce1ae4353f7d0165e9651c6269f1e5c6f7912eb`
 
-## Display profiles in this installer
+## Validation
 
-After Wabbajack finishes, open Mod Organizer 2 and use its **Profile** dropdown:
+A fresh Wabbajack install using cached source archives completed successfully. Wabbajack's native file verifier reported zero errors. The installed 1.6.1170 build completed SKSE startup and activated Cabbage for Lux in Open Shaders. Broad gameplay and save migration remain outside this startup test.
 
-- **Origins Of FROST** — standard 16:9 (default).
-- **Origins Of FROST - 21x9 (3440x1440)** — ultrawide, with native Vel’dun UI variants and 3440×1440 display settings.
+## License and community
 
-Both profiles install together. This is a choice in MO2 after installation, not a Wabbajack wizard option. The profiles share gameplay/plugin order and use separate local saves. Start a new character for beta testing. The ultrawide interface still needs in-game visual checks.
+The compiled modlist is **CC BY-NC-SA 4.0**. The MIT grant in [LICENSE](LICENSE) applies only to original FROST configuration and documentation. Third-party components retain their own terms. Download, beta access, and support are free.
 
-The 14 November two-profile build passed an update-install test using existing cached downloads, followed by Wabbajack’s native file verifier with **0 errors**. All four existing save files remained unchanged. A fresh empty-folder install of this revision and broader runtime testing remain pending. Root Builder manages the launch-time root files; launch **SKSE through MO2**.
+[FROST FX Discord](https://discord.gg/bPDhhyBej3) · [Previous Gallery release guide](https://github.com/FROSTGAMINGVERSE/Origins-of-FROST-Wabbajack/blob/release/2.0.0-beta/README.md)

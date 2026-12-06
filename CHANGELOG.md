@@ -1,5 +1,14 @@
 # Publication history
 
+## 2.0.4 Beta
+
+This update brings the Open Shaders build to Origins of FROST. It ships one curated MO2 profile with Open Shaders 2.25.0, Cabbage 1.2.8 for Lux through Effects 11, and the updated gameplay, animation, and performance mods in the December playtest.
+
+- The latest playtest enables Advanced Skin, Detail Maps, Procedural Aurora, Snow Deformation, Tree Wind, and Unified Water. Effects 11 provides the Cabbage post-processing.
+- The list includes updates to movement and facial animation, plus Faster Shadows, Faster Textures, and Faster Save and Startup Loading.
+- This remains a beta. Start a new game for this update and keep your earlier installation and saves if you want to continue that character.
+- The public build uses the same Open Shaders setup with DLSS 5 Neural Rendering disabled by default. The separate NVIDIA neural runtime used in the showcase is not included in the installer.
+
 ## 2.0.0 Beta — Two-profile installer (2026-11-14)
 
 - Submission checks passed again. The upstream bot closed PR3949 during its branch refresh; replacement PR3950 is open for maintainer review.
