@@ -9,9 +9,9 @@ This update brings the Open Shaders build to Origins of FROST. It ships one cura
 
 ## Download
 
-[Download Origins of FROST 2.0.4 Beta](https://authored-files.wabbajack.org/Origins%20Of%20Frost%202.0.4%20Beta.wabbajack_6602e3cf-576d-484d-bc33-493cb9ed97e2)
+[Get Wabbajack](https://www.wabbajack.org/), then open **Browse lists**, enable **Non-featured**, and search for **Origins Of Frost Beta**. Open the listing and choose **Download & Install**. The listing should show version **2.0.4**. Restart Wabbajack if it still shows **2.0.0**.
 
-Installer size 3,976,574,513 bytes. SHA-256 "b730c48f4b5d3961f0de2276e818ee34ffa3e0616a3e5e5d0b7baa4c6bffc372".
+Installer size 3,976,574,513 bytes. SHA-256 `b730c48f4b5d3961f0de2276e818ee34ffa3e0616a3e5e5d0b7baa4c6bffc372`.
 
 ## Install
 
